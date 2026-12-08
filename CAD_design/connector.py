@@ -61,9 +61,9 @@ def build_part(
 
 variations = {
     "default": {},
-    "wide": {"rad_out": 11, "rad_mid": 7},
-    "very_wide": {"rad_out": 12, "rad_mid": 7},
-    "thin": {"rad_out": 9, "rad_mid": 6},
+    "wide": {"rad_out": 4.5, "rad_mid": 2.5},
+    "very_wide": {"rad_out": 5.0, "rad_mid": 3},
+    "thin": {"rad_out": 3.5, "rad_mid": 1.8},
 }
 
 out_dir = Path("CAD_design/connector_exports")
